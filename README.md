@@ -21,7 +21,8 @@
 ![Arbeitslosigkeit in Berlin](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Karte1.png?raw=true)
 
 # Berlin Temperatur
-![Berlin Temperatur](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Layout.jpg?raw=true)
+![Temperatur](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Temperatur.jpg?raw=true)
+
 
 # Drogenkonzentration im Abwasser
 ![Drogenkonzentrarion im Abwasser](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Layout1.jpg?raw=true)
