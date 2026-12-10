@@ -24,5 +24,6 @@
 ![Mietpreise in Deutschland](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Mietpreise_3D.jpg?raw=true)
 
 # Ausländeranteil in Deutschland
+![Ausländerqoute in Deutschland](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Ausl%C3%A4nderquote_.jpg?raw=true)
 
 
