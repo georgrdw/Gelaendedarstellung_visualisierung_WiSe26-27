@@ -18,3 +18,7 @@
 ![Drogenkonzentrarion im Abwasser](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Layout1.jpg?raw=true)
 ![Drogenkonzentrarion im Abwasser](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Piechart.jpg?raw=true)
 ![Drogenkonzentrarion im Abwasser](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Layout.jpg?raw=true)
+
+# Mietpreise in Deutschland
+![Mietpreise in Deutschland](https://github.com/georgrdw/Gelaendedarstellung_visualisierung_WiSe26-27/blob/main/Mietpreise_2D.jpg?raw=true)
+
